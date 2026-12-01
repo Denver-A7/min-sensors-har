@@ -46,4 +46,4 @@ UCI Machine Learning Repository. Human Activity Recognition Using Smartphones (d
 
 ## Team
 
-Andrew Rodricks, Ayham Abushanab, Charlie Morrow, Raiden De Luna, Denver Auncion
+Andrew Rodricks, Ayham Abushanab, Charlie Morrow, Raiden De Luna, Denver Asuncion

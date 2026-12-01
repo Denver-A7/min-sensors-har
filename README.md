@@ -1,6 +1,6 @@
 # How Few Sensors Does a Wearable Need?
 
-A Streamlit demo for the ME 131 project at SJSU. It shows how well simple models can recognize 6 daily activities with fewer sensor features. It uses the public UCI HAR dataset.
+A Streamlit demo that shows how well simple models can recognize 6 daily activities with fewer sensor features. It uses the public UCI HAR dataset.
 
 ## Install
 
